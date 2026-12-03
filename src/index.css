@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-ivory text-espresso font-sans antialiased; }
+  h1, h2, h3 { @apply text-espresso; }
+}
+@layer components {
+  .card { @apply bg-card border border-sand rounded-card shadow-soft; }
+  .btn { @apply inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-taupe; }
+  .btn-primary { @apply btn bg-espresso text-ivory hover:bg-espresso-600; }
+  .btn-secondary { @apply btn border border-sand bg-card text-espresso hover:bg-taupe-soft; }
+  .btn-ghost { @apply btn px-2 py-1.5 text-stone hover:text-espresso hover:bg-taupe-soft; }
+  .input { @apply w-full rounded-lg border border-sand bg-card px-3 py-2 text-sm text-espresso placeholder:text-stone/70 focus:outline-none focus:border-taupe focus:ring-2 focus:ring-taupe/20 transition; }
+  .label { @apply block text-xs font-medium text-stone mb-1.5; }
+  .section-title { @apply text-[15px] font-semibold text-espresso; }
+  .muted { @apply text-sm text-stone; }
+  .th { @apply px-4 py-3 text-left text-[11px] font-semibold uppercase tracking-wider text-stone whitespace-nowrap; }
+  .td { @apply px-4 py-3.5 text-sm text-espresso whitespace-nowrap; }
+}
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #DED5CA; border-radius: 8px; }
+.skeleton { background: linear-gradient(90deg,#EDE6DD 25%,#F4EFE8 50%,#EDE6DD 75%); background-size: 200% 100%; animation: sk 1.4s infinite; }
+@keyframes sk { to { background-position: -200% 0; } }
